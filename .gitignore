@@ -1,0 +1,6 @@
+data/
+results/assemblies/
+*.fastq.gz
+.ipynb_checkpoints/
+__pycache__/
+metadata/*.xlsx

@@ -1,0 +1,24 @@
+name: ecoli-amr
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  # read QC, assembly, assembly QC
+  - fastp
+  - shovill
+  - quast
+  - seqkit
+  # typing and resistance genes
+  - ncbi-amrfinderplus
+  - mlst
+  - mob_suite
+  # quick distance tree (week 4); IQ-TREE can come later
+  - mashtree
+  - iqtree
+  - openpyxl
