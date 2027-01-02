@@ -4,3 +4,4 @@ results/assemblies/
 .ipynb_checkpoints/
 __pycache__/
 metadata/*.xlsx
+logs/
